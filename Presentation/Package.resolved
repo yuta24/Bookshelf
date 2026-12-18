@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kean/Nuke.git",
       "state" : {
-        "revision" : "30f7a7e72e0607d304fbf69c799474bd5fb6d1ce",
-        "version" : "13.2.0"
+        "revision" : "5cc9c4bc99d57b54c9cbf6bbaa284396390e3206",
+        "version" : "14.0.1"
       }
     },
     {
